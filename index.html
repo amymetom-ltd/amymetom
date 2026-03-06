@@ -133,11 +133,17 @@ nav.stuck{
 #hero{
   min-height:100vh;
   background:var(--cream);
+  display:flex;align-items:center;
+  position:relative;overflow:hidden;
+}
+.hero-inner{
+  max-width:1180px;width:100%;
+  margin:0 auto;padding:0 2.5rem;
   display:grid;
   grid-template-columns:1fr 1fr;
   align-items:center;
   gap:4rem;
-  position:relative;overflow:hidden;
+  position:relative;z-index:2;
 }
 /* subtle grid texture */
 #hero::before{
@@ -157,8 +163,7 @@ nav.stuck{
 }
 .hero-text{
   position:relative;z-index:2;
-  padding:9rem 0 6rem 2.5rem;
-  max-width:1180px;margin-right:auto;
+  padding:5rem 0;
 }
 
 .hero-title{
@@ -209,10 +214,10 @@ nav.stuck{
 /* Hero image mosaic */
 .hero-images{
   position:relative;z-index:2;
-  padding:9rem 2.5rem 6rem 0;
+  padding:5rem 0;
   display:grid;
   grid-template-columns:1fr 1fr;
-  grid-template-rows:255px 175px;
+  grid-template-rows:240px 165px;
   gap:1rem;
 }
 .hero-img{
@@ -566,8 +571,8 @@ footer{
 
 /* ─── RESPONSIVE ─── */
 @media(max-width:1024px){
-  #hero{grid-template-columns:1fr;padding:0}
-  .hero-text{padding:8rem 2.5rem 3rem}
+  .hero-inner{grid-template-columns:1fr;padding:0 1.5rem}
+  .hero-text{padding:8rem 0 3rem}
   .hero-images{display:none}
   #hero::after{display:none}
   .about-body{padding:2rem 1.8rem}
@@ -620,6 +625,7 @@ footer{
 
 <!-- HERO / COVER -->
 <section id="hero">
+  <div class="hero-inner">
   <div class="hero-text fi">
     <div class="hero-title">
       מומחי ההנדסה<br>
@@ -668,6 +674,7 @@ footer{
       <img src="תכנון תנועה צירי העדפה בלוד.jpg" alt="תכנון תנועה – לוד">
     </div>
   </div>
+  </div><!-- /hero-inner -->
 
   <div class="hero-cut"></div>
 </section>
