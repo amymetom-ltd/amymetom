@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>אמי-מתום מהנדסים ויועצים בע"מ | פרופיל חברה 2025</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* ─── RESET ─── */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+/* ─── VARIABLES ─── */
+:root{
+  --cream:   #F2ECE3;
+  --cream2:  #EAE3D8;
+  --white:   #FFFFFF;
+  --dark:    #1C1C1E;
+  --mid:     #3C3C3E;
+  --muted:   #7A7A7C;
+  --light:   #B0ADA8;
+  --border:  rgba(28,28,30,.1);
+  --orange:  #E87D18;
+  --or2:     #FF9830;
+  --orbg:    rgba(232,125,24,.09);
+  --orbd:    rgba(232,125,24,.28);
+  --sh:      0 4px 24px rgba(0,0,0,.09);
+  --shmd:    0 10px 40px rgba(0,0,0,.13);
+}
+
+/* ─── BASE ─── */
+body{
+  font-family:'Heebo',sans-serif;
+  background:var(--cream);
+  color:var(--dark);
+  direction:rtl;
+  text-align:right;
+  line-height:1.7;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-thumb{background:var(--cream2);border-radius:3px}
+::-webkit-scrollbar-thumb:hover{background:var(--orange)}
+
+/* ─── UTILITIES ─── */
+.container{max-width:1180px;margin:0 auto;padding:0 2.5rem}
+.sec{padding:6rem 0}
+.sec-white{background:var(--white)}
+.sec-cream{background:var(--cream)}
+
+.tag{
+  display:inline-block;
+  font-size:.68rem;font-weight:700;
+  letter-spacing:3px;text-transform:uppercase;
+  color:var(--orange);
+  margin-bottom:.9rem;
+}
+.tag::before{content:'— '}
+
+h2{
+  font-size:clamp(1.9rem,3.2vw,2.8rem);
+  font-weight:900;letter-spacing:-1px;
+  line-height:1.12;color:var(--dark);
+  margin-bottom:1.1rem;
+}
+.lead{
+  font-size:1.05rem;color:var(--muted);
+  line-height:1.8;max-width:680px;
+}
+
+/* ─── KEYFRAMES ─── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes tagSlide{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+@keyframes scaleIn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+
+/* ─── FADE-IN ─── */
+.fi{opacity:0;transform:translateY(26px);transition:opacity .72s cubic-bezier(.22,1,.36,1),transform .72s cubic-bezier(.22,1,.36,1)}
+.fi.in{opacity:1;transform:none}
+.fi.d1{transition-delay:.12s}.fi.d2{transition-delay:.22s}
+.fi.d3{transition-delay:.34s}.fi.d4{transition-delay:.46s}
+.fi.d5{transition-delay:.58s}.fi.d6{transition-delay:.7s}
+
+/* ─── LEADERSHIP LABEL ─── */
+.leadership-label{
+  font-size:clamp(1.6rem,2.4vw,2.2rem);
+  font-weight:900;letter-spacing:-1px;
+  color:var(--dark);margin-bottom:1.8rem;
+  line-height:1.1;
+}
+
+/* ─── NAV ─── */
+nav{
+  position:fixed;top:0;right:0;left:0;z-index:100;
+  padding:1.2rem 0;
+  transition:all .4s ease;
+}
+nav.stuck{
+  background:rgba(255,255,255,.97);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+  padding:.75rem 0;
+  box-shadow:0 2px 20px rgba(0,0,0,.08);
+}
+.nav-inner{
+  max-width:1180px;margin:0 auto;padding:0 2.5rem;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.nav-logo img{height:52px;}
+.nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
+.nav-links a{
+  font-size:.87rem;font-weight:600;color:var(--muted);
+  transition:color .2s;position:relative;
+}
+.nav-links a:hover{color:var(--dark)}
+.nav-links a::after{
+  content:'';position:absolute;bottom:-3px;right:0;
+  width:0;height:2px;background:var(--orange);
+  transition:width .3s ease;
+}
+.nav-links a:hover::after{width:100%}
+.nav-cta{
+  background:var(--orange)!important;color:#fff!important;
+  padding:.45rem 1.3rem;border-radius:4px;
+  transition:background .2s!important;
+}
+.nav-cta:hover{background:var(--or2)!important}
+.nav-cta::after{display:none!important}
+
+/* ─── HERO / COVER ─── */
+#hero{
+  min-height:100vh;
+  background:var(--cream);
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:4rem;
+  position:relative;overflow:hidden;
+}
+/* subtle grid texture */
+#hero::before{
+  content:'';position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(28,28,30,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(28,28,30,.035) 1px,transparent 1px);
+  background-size:52px 52px;
+  pointer-events:none;
+}
+/* orange left accent bar */
+#hero::after{
+  content:'';position:absolute;
+  top:0;right:50%;transform:translateX(50%);
+  width:1px;height:100%;
+  background:linear-gradient(to bottom,transparent,rgba(232,125,24,.18),transparent);
+}
+.hero-text{
+  position:relative;z-index:2;
+  padding:9rem 0 6rem 2.5rem;
+  max-width:1180px;margin-right:auto;
+}
+
+.hero-title{
+  font-size:clamp(2.2rem,3.8vw,3.6rem);
+  font-weight:900;line-height:1.08;
+  letter-spacing:-2px;color:var(--dark);
+  margin-bottom:1.4rem;
+}
+.hero-title span{color:var(--orange)}
+
+.hero-desc{
+  font-size:1.05rem;color:var(--muted);
+  line-height:1.8;margin-bottom:2.5rem;
+  max-width:460px;
+}
+
+.hero-stats{
+  display:flex;gap:2.5rem;
+  padding-top:2rem;border-top:1px solid var(--border);
+  margin-bottom:2.5rem;
+}
+.hstat-n{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:2.6rem;font-weight:800;
+  line-height:1;letter-spacing:-1.5px;color:var(--dark);
+}
+.hstat-n sup{font-size:1.2rem;color:var(--orange)}
+.hstat-l{font-size:.72rem;color:var(--muted);font-weight:500;margin-top:.3rem}
+
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-org{
+  background:var(--orange);color:#fff;
+  padding:.85rem 2rem;border-radius:5px;
+  font-weight:700;font-size:.92rem;font-family:'Heebo',sans-serif;
+  transition:all .25s;border:none;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.45rem;
+}
+.btn-org:hover{background:var(--or2);transform:translateY(-2px);box-shadow:0 8px 28px rgba(232,125,24,.35)}
+.btn-ghost{
+  background:transparent;color:var(--dark);
+  padding:.85rem 2rem;border-radius:5px;
+  font-weight:600;font-size:.92rem;font-family:'Heebo',sans-serif;
+  border:1.5px solid var(--border);transition:all .25s;
+  display:inline-flex;align-items:center;
+}
+.btn-ghost:hover{border-color:var(--dark);background:var(--dark);color:#fff}
+
+/* Hero image mosaic */
+.hero-images{
+  position:relative;z-index:2;
+  padding:9rem 2.5rem 6rem 0;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  grid-template-rows:255px 175px;
+  gap:1rem;
+}
+.hero-img{
+  border-radius:10px;overflow:hidden;
+  box-shadow:var(--shmd);
+  position:relative;
+}
+.hero-img img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .6s ease;
+}
+.hero-img:hover img{transform:scale(1.04)}
+/* First image spans full width */
+.hero-img.wide{grid-column:span 2;border-radius:10px}
+/* Bottom cut */
+.hero-cut{
+  position:absolute;bottom:-1px;left:0;right:0;
+  height:70px;background:var(--white);
+  clip-path:polygon(0 40px,100% 0,100% 70px,0 70px);
+}
+
+/* ─── ABOUT ─── */
+#about{background:var(--cream)}
+.about-body{
+  background:var(--white);
+  border-radius:16px;
+  padding:3.5rem 4rem;
+  box-shadow:var(--shmd);
+}
+.about-lead{
+  font-size:1.1rem;color:var(--mid);
+  line-height:2;margin:1.6rem 0 2.8rem;
+}
+.about-highlights{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:1rem;
+}
+.highlight{
+  background:var(--cream);
+  border-radius:10px;
+  padding:1.5rem 1.7rem;
+  border-top:3px solid var(--orange);
+  display:flex;flex-direction:column;gap:.4rem;
+  transition:box-shadow .25s,transform .25s;
+}
+.highlight:hover{
+  box-shadow:0 6px 22px rgba(232,125,24,.12);
+  transform:translateY(-2px);
+}
+.hl-dot{display:none}
+.hl-text{font-size:1rem;color:var(--mid);line-height:1.7}
+.hl-text strong{
+  font-size:1.05rem;color:var(--dark);font-weight:800;
+  display:block;margin-bottom:.3rem;
+}
+
+/* ─── SPECIALIZATIONS ─── */
+#services{background:var(--cream)}
+.svc-header{
+  display:flex;justify-content:space-between;
+  align-items:flex-end;gap:2rem;flex-wrap:wrap;
+  margin-bottom:3rem;
+}
+.svc-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.5px;
+  background:var(--border);
+  border-radius:10px;overflow:hidden;
+}
+.svc-item{
+  background:var(--white);
+  padding:2.2rem 1.8rem;
+  position:relative;overflow:hidden;
+  transition:background .25s;
+}
+.svc-item::before{
+  content:'';position:absolute;
+  top:0;right:0;width:3px;height:0;
+  background:var(--orange);
+  transition:height .4s cubic-bezier(.25,.46,.45,.94);
+  border-radius:0 10px 0 0;
+}
+.svc-item:hover{background:var(--cream)}
+.svc-item:hover::before{height:100%}
+.svc-n{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:3.2rem;font-weight:800;
+  color:rgba(232,125,24,.5);line-height:1;
+  margin-bottom:.6rem;letter-spacing:-2px;
+  transition:color .3s;
+}
+.svc-item:hover .svc-n{color:var(--orange)}
+.svc-item h3{font-size:1.05rem;font-weight:800;color:var(--dark);margin-bottom:.5rem}
+.svc-item p{font-size:.85rem;color:var(--muted);line-height:1.65}
+
+/* ─── PROJECTS ─── */
+#projects{background:var(--white)}
+.proj-header{
+  display:flex;justify-content:space-between;
+  align-items:flex-end;gap:2rem;flex-wrap:wrap;
+  margin-bottom:3rem;
+}
+.proj-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  grid-template-rows:auto auto;
+  gap:1.5rem;
+}
+.proj-card{
+  border-radius:12px;overflow:hidden;
+  box-shadow:var(--sh);
+  background:var(--cream);
+  transition:all .35s;
+  position:relative;
+}
+.proj-card:hover{box-shadow:var(--shmd);transform:translateY(-4px)}
+.proj-img{
+  width:100%;height:255px;
+  object-fit:cover;
+  object-position:center top;
+  transition:transform .6s ease;
+  display:block;
+}
+.proj-card:hover .proj-img{transform:scale(1.04)}
+.proj-card.featured .proj-img{height:285px}
+.proj-body{padding:1.6rem 1.8rem}
+.proj-tag{
+  display:inline-block;
+  background:var(--orbg);border:1px solid var(--orbd);
+  color:var(--orange);font-size:.67rem;font-weight:700;
+  padding:.22rem .8rem;border-radius:100px;
+  letter-spacing:.3px;margin-bottom:.7rem;
+}
+.proj-body h3{font-size:1.15rem;font-weight:800;color:var(--dark);margin-bottom:.4rem}
+.proj-body p{font-size:.86rem;color:var(--muted);line-height:1.65}
+
+/* ─── TEAM ─── */
+#team{background:var(--cream)}
+.team-intro{
+  display:grid;grid-template-columns:3fr 2fr;
+  gap:4rem;align-items:start;margin-bottom:3.5rem;
+}
+.team-count{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:5.5rem;font-weight:800;
+  color:var(--cream2);line-height:1;letter-spacing:-4px;
+  margin-bottom:.5rem;
+}
+.team-count span{color:var(--orange)}
+.team-desc{font-size:.95rem;color:var(--muted);line-height:1.8}
+
+/* Leadership cards */
+.leadership-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.8rem;
+}
+.leader-card{
+  background:var(--white);
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:var(--sh);
+  transition:all .35s;
+}
+.leader-card:hover{box-shadow:var(--shmd);transform:translateY(-5px)}
+.leader-photo{
+  width:100%;height:280px;
+  overflow:hidden;position:relative;
+  background:var(--cream2);
+}
+.leader-photo img{
+  width:100%;height:100%;
+  object-fit:cover;object-position:center top;
+  transition:transform .5s ease;
+}
+.leader-card:hover .leader-photo img{transform:scale(1.04)}
+.leader-body{
+  padding:1.6rem 1.8rem 1.8rem;
+  border-top:3px solid var(--orange);
+}
+.leader-role{
+  font-size:.67rem;font-weight:700;
+  letter-spacing:2px;text-transform:uppercase;
+  color:var(--orange);margin-bottom:.5rem;
+}
+.leader-body h3{
+  font-size:1.2rem;font-weight:900;
+  color:var(--dark);margin-bottom:.3rem;
+  letter-spacing:-.5px;
+}
+.leader-cred{
+  font-size:.78rem;color:var(--light);
+  font-weight:500;
+}
+@media(max-width:1024px){
+  .leadership-grid{grid-template-columns:1fr;gap:1.2rem}
+  .leader-photo{height:220px}
+}
+
+/* ─── CLIENTS ─── */
+#clients{background:var(--white)}
+.clients-header{margin-bottom:3rem}
+.clients-grid{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:1px;
+  background:var(--border);
+  border:1px solid var(--border);
+  border-radius:10px;overflow:hidden;
+  margin-bottom:2.5rem;
+}
+.client-cell{
+  background:var(--white);
+  padding:1.15rem .9rem;
+  text-align:center;
+  font-size:.86rem;font-weight:600;
+  color:var(--mid);
+  transition:background .22s,color .22s,box-shadow .22s;
+  min-height:64px;
+  display:flex;align-items:center;justify-content:center;
+  line-height:1.35;
+  position:relative;
+  cursor:default;
+}
+.client-cell:hover{
+  background:var(--orbg);
+  color:var(--dark);
+  box-shadow:inset 0 0 0 1.5px var(--orbd);
+  z-index:1;
+}
+
+.intl-row{
+  display:flex;align-items:center;
+  gap:1.5rem;flex-wrap:wrap;
+  padding:1.8rem 0 0;
+  border-top:1px solid var(--border);
+}
+.intl-lbl{
+  font-size:.68rem;font-weight:700;
+  letter-spacing:2.5px;text-transform:uppercase;
+  color:var(--orange);flex-shrink:0;
+}
+.intl-countries{
+  display:flex;flex-wrap:wrap;gap:0;
+}
+.intl-countries span{
+  font-size:.82rem;color:var(--muted);
+  padding:.1rem .75rem;
+  border-left:1px solid var(--border);
+}
+.intl-countries span:last-child{border-left:none}
+
+/* ─── CONTACT ─── */
+#contact{background:var(--dark);padding:6rem 0}
+#contact .tag{color:var(--orange)}
+#contact h2{color:#fff}
+.contact-layout{
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  gap:5rem;margin-top:3.5rem;align-items:start;
+}
+.contact-copy h3{
+  font-size:1rem;color:#fff;
+  font-weight:700;margin-bottom:.7rem;
+}
+.contact-copy p{
+  font-size:.9rem;
+  color:rgba(255,255,255,.55);
+  line-height:1.75;margin-bottom:1.5rem;
+}
+.btn-org-dark{
+  background:var(--orange);color:#fff;
+  padding:.8rem 1.8rem;border-radius:5px;
+  font-weight:700;font-size:.9rem;
+  font-family:'Heebo',sans-serif;
+  transition:all .25s;display:inline-block;
+}
+.btn-org-dark:hover{background:var(--or2)}
+
+.offices{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.5rem;
+}
+.office{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:10px;padding:1.8rem 1.6rem;
+  transition:border-color .3s;
+}
+.office:hover{border-color:var(--orbd)}
+.office-tag{
+  display:inline-block;
+  background:var(--orbg);color:var(--orange);
+  font-size:.65rem;font-weight:700;
+  padding:.22rem .8rem;border-radius:100px;
+  letter-spacing:1.5px;margin-bottom:1.1rem;
+}
+.office h4{font-size:1rem;font-weight:800;color:#fff;margin-bottom:1rem}
+.o-row{
+  display:flex;align-items:flex-start;gap:.6rem;
+  font-size:.83rem;color:rgba(255,255,255,.5);
+  margin-bottom:.6rem;line-height:1.5;
+}
+.o-row svg{width:13px;height:13px;flex-shrink:0;margin-top:2px;stroke:var(--orange);fill:none;stroke-width:2}
+.o-row a{color:rgba(255,255,255,.5);transition:color .2s}
+.o-row a:hover{color:var(--orange)}
+
+/* ─── FOOTER ─── */
+footer{
+  background:var(--cream);
+  border-top:1px solid var(--border);
+  padding:2rem 0;
+}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:0 2.5rem;
+  display:flex;align-items:center;
+  justify-content:space-between;
+  gap:1rem;flex-wrap:wrap;
+}
+.footer-logo img{height:32px;}
+.footer-copy{font-size:.78rem;color:var(--muted)}
+.footer-links{display:flex;gap:1.2rem}
+.footer-links a{font-size:.8rem;color:var(--muted);transition:color .2s}
+.footer-links a:hover{color:var(--orange)}
+
+/* ─── MICRO-INTERACTIONS ─── */
+/* Highlight row slides in when parent is visible */
+.about-highlights .highlight{
+  transition:background .2s,padding .2s;
+}
+.about-highlights .highlight:hover{
+  background:var(--orbg);
+  padding-right:1.2rem;
+  border-radius:6px;
+}
+/* Service item number full reveal on hover already handled by .svc-item:hover .svc-n */
+
+/* Subtle hero-stats count pulse */
+.hstat-n{transition:transform .3s ease}
+.hstat-n:hover{transform:scale(1.06)}
+
+/* Project tag subtle lift */
+.proj-tag{transition:background .2s,box-shadow .2s}
+.proj-card:hover .proj-tag{
+  background:var(--orange);color:#fff;
+  border-color:var(--orange);
+}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1024px){
+  #hero{grid-template-columns:1fr;padding:0}
+  .hero-text{padding:8rem 2.5rem 3rem}
+  .hero-images{display:none}
+  #hero::after{display:none}
+  .about-body{padding:2rem 1.8rem}
+  .about-highlights{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .proj-grid{grid-template-columns:1fr}
+  .team-intro{grid-template-columns:1fr;gap:2rem}
+  .leadership-grid{grid-template-columns:1fr;gap:1.2rem}
+  .contact-layout{grid-template-columns:1fr;gap:3rem}
+  .offices{grid-template-columns:1fr}
+  .clients-grid{grid-template-columns:repeat(3,1fr)}
+  .nav-links{display:none}
+}
+@media(max-width:640px){
+  .svc-grid{grid-template-columns:1fr}
+  .clients-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ─── PRINT ─── */
+@media print{
+  nav,#hero::before,#hero::after,.hero-cut,.hero-images{display:none}
+  .fi{opacity:1!important;transform:none!important}
+  .leadership-grid{grid-template-columns:repeat(3,1fr)!important}
+  .about-highlights{grid-template-columns:1fr 1fr!important}
+  .about-body{box-shadow:none!important;border:1px solid #ddd}
+  .clients-grid{grid-template-columns:repeat(5,1fr)!important}
+  section,#contact{padding:2rem 0}
+  #hero{min-height:auto;padding-top:2rem}
+  .leader-photo{height:200px!important}
+  *{animation:none!important;transition:none!important;box-shadow:none!important}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-inner">
+    <div class="nav-logo"><img src="לוגו אמי מתום -עברית שקוף.png" alt="אמי-מתום"></div>
+    <ul class="nav-links">
+      <li><a href="#about">אודות</a></li>
+      <li><a href="#services">התמחויות</a></li>
+      <li><a href="#projects">פרויקטים</a></li>
+      <li><a href="#team">הצוות</a></li>
+      <li><a href="#clients">לקוחות</a></li>
+      <li><a href="#contact" class="nav-cta">צרו קשר</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO / COVER -->
+<section id="hero">
+  <div class="hero-text fi">
+    <div class="hero-title">
+      מומחי ההנדסה<br>
+      <span>שמובילים את ישראל</span><br>
+      קדימה
+    </div>
+    <p class="hero-desc">
+      חברת הנדסה מובילה עם למעלה מ-30 שנות ניסיון בתכנון, ייעוץ וניהול פרויקטים —
+      מתשתיות תחבורה מורכבות ועד בניינים ייעודיים ופרויקטים בינלאומיים.
+    </p>
+    <div class="hero-stats">
+      <div>
+        <div class="hstat-n"><span class="cnt" data-t="200">0</span><sup>+</sup></div>
+        <div class="hstat-l">מהנדסים ומומחים</div>
+      </div>
+      <div>
+        <div class="hstat-n"><span class="cnt" data-t="30">0</span><sup>+</sup></div>
+        <div class="hstat-l">שנות פעילות</div>
+      </div>
+      <div>
+        <div class="hstat-n">3</div>
+        <div class="hstat-l">סניפים בישראל</div>
+      </div>
+    </div>
+    <div class="hero-actions">
+      <a href="#about" class="btn-org">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+        לפרופיל המלא
+      </a>
+      <a href="#contact" class="btn-ghost">צרו קשר</a>
+    </div>
+  </div>
+
+  <!-- Image mosaic (right side) -->
+  <div class="hero-images fi d1">
+    <!-- Wide top image: railway + urban development -->
+    <div class="hero-img wide">
+      <img src="יבנה.jpg" alt="תחנת רכבת ופיתוח עירוני – יבנה">
+    </div>
+    <!-- Bottom left: light rail station -->
+    <div class="hero-img">
+      <img src="קו ירוק סגול.jpg" alt="רכבת קלה – קו ירוק">
+    </div>
+    <!-- Bottom right: traffic planning -->
+    <div class="hero-img">
+      <img src="תכנון תנועה צירי העדפה בלוד.jpg" alt="תכנון תנועה – לוד">
+    </div>
+  </div>
+
+  <div class="hero-cut"></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec">
+  <div class="container">
+    <div class="about-body fi">
+      <div class="tag">אודות החברה</div>
+      <h2>מהנדסים ויועצים —<br>מהשרטוט ועד הביצוע</h2>
+      <p class="about-lead">
+        אמי-מתום מהנדסים ויועצים בע"מ היא חברת הנדסה מובילה בישראל, המחויבת
+        לחדשנות ומצוינות בכל פרויקט שאנו מובילים. החברה מתמחה בייעוץ, תכנון
+        וניהול פרויקטים הנדסיים מורכבים — ממגה-פרויקטי תשתית, גשרים ומנהרות,
+        ועד בניינים ייעודיים ותשתיות עירוניות. כלל מקצועות הליבה מתוכננים בתוך
+        הבית, ומחלקת BIM ייעודית מלווה כל פרויקט מהשרטוט הראשוני ועד המסירה.
+        לחברה ניסיון בינלאומי נרחב הכולל פרויקטים בעשרות מדינות באפריקה ואמריקה הלטינית.
+      </p>
+      <div class="about-highlights fi d2">
+        <div class="highlight">
+          <div class="hl-text">
+            <strong>תכנון כולל תחת קורת גג אחת</strong>
+            כל מקצועות הליבה בתוך הארגון — תיאום מושלם ואיכות עליונה בכל שלב.
+          </div>
+        </div>
+        <div class="highlight">
+          <div class="hl-text">
+            <strong>ליווי מלא לאורך כל חיי הפרויקט</strong>
+            מתכנן ראשי מהשלב הראשוני ועד הפיקוח העליון — אחריות אחת, תוצאה אחת.
+          </div>
+        </div>
+        <div class="highlight">
+          <div class="hl-text">
+            <strong>ניסיון בינלאומי מגוון</strong>
+            פרויקטים ביותר מ-10 מדינות, בשיתוף עם חברות מובילות מאירופה ומהעולם.
+          </div>
+        </div>
+        <div class="highlight">
+          <div class="hl-text">
+            <strong>חלוצים בטכנולוגיית BIM</strong>
+            מחלקה ייעודית המבטיחה תוצרים מתואמים, מדויקים ואיכותיים — בכל פרויקט.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIALIZATIONS -->
+<section id="services" class="sec sec-cream">
+  <div class="container">
+    <div class="svc-header fi">
+      <div>
+        <div class="tag">תחומי ההתמחות</div>
+        <h2>מומחיות הנדסית<br>מקיפה ומגוונת</h2>
+      </div>
+      <p class="lead" style="max-width:360px;">
+        תכנון כל מקצועות הליבה בתוך הבית —
+        מתחבורה לקונסטרוקציה, מ-BIM לניהול מגה-פרויקטים.
+      </p>
+    </div>
+    <div class="svc-grid fi d1">
+      <div class="svc-item">
+        <div class="svc-n">01</div>
+        <h3>תכנון תחבורה ותנועה</h3>
+        <p>תחזיות ביקוש, מיקרו-סימולציה, תכנון רמזורים ומערכות תחבורה לעיר החכמה.</p>
+      </div>
+      <div class="svc-item">
+        <div class="svc-n">02</div>
+        <h3>כבישים, ניקוז ופיתוח שטח</h3>
+        <p>תכנון צירי תנועה, מחלפים, מערכות ניקוז ופיתוח תשתיות עירוניות ואזוריות.</p>
+      </div>
+      <div class="svc-item">
+        <div class="svc-n">03</div>
+        <h3>קונסטרוקציית בניינים</h3>
+        <p>מגורים, מסחר, תעשייה, בתי חולים, מוסדות חינוך, מלונות ובנייה טרומית.</p>
+      </div>
+      <div class="svc-item">
+        <div class="svc-n">04</div>
+        <h3>גשרים ומנהרות</h3>
+        <p>מבני דרך מורכבים — גשרים, מנהרות עירוניות ומבני תשתית ייחודיים.</p>
+      </div>
+      <div class="svc-item">
+        <div class="svc-n">05</div>
+        <h3>הסעת המונים ורכבות</h3>
+        <p>תכנון ופיקוח עליון לרכבות קלות, מטרו ותחבורה ציבורית מתקדמת.</p>
+      </div>
+      <div class="svc-item">
+        <div class="svc-n">06</div>
+        <h3>BIM וניהול פרויקטים</h3>
+        <p>מחלקה ייעודית לתיאום מלא, בקרת איכות ועמידה בלוחות זמנים בכל פרויקט.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="sec sec-white">
+  <div class="container">
+    <div class="proj-header fi">
+      <div>
+        <div class="tag">פרויקטים נבחרים</div>
+        <h2>פרויקטים שמעצבים<br>את פני ישראל</h2>
+      </div>
+      <p class="lead" style="max-width:360px;">
+        מגה-פרויקטים מורכבים ורב-תחומיים —
+        ממנהרות ורכבות קלות, דרך גשרים ומחלפים, ועד לשכונות עתיד.
+      </p>
+    </div>
+    <div class="proj-grid">
+
+      <!-- 1: יבנה – mass transit + urban -->
+      <div class="proj-card featured fi">
+        <img class="proj-img" src="יבנה.jpg" alt="תחנת רכבת ופיתוח עירוני – יבנה">
+        <div class="proj-body">
+          <div class="proj-tag">הסעת המונים · מסילות</div>
+          <h3>תחנת רכבת ופיתוח עירוני – יבנה</h3>
+          <p>תכנון מפורט של תחנת רכבת ומרחב עירוני משולב — תיאום בין תשתיות מסילה, תחבורה ציבורית, גישה להולכי רגל ופיתוח הסביבה הבנויה.</p>
+        </div>
+      </div>
+
+      <!-- 2: קו ירוק – light rail station -->
+      <div class="proj-card featured fi d1">
+        <img class="proj-img" src="קו ירוק סגול.jpg" alt="תחנת רכבת קלה – קו ירוק">
+        <div class="proj-body">
+          <div class="proj-tag">הסעת המונים · ירושלים</div>
+          <h3>הרכבת הקלה בירושלים – קו ירוק</h3>
+          <p>תכנון תחנות, פיקוח עליון וניהול בטיחות לקו הירוק ומקטע תלפיות בקו הכחול — מהפרויקטים המורכבים ביותר שבוצעו בישראל.</p>
+        </div>
+      </div>
+
+      <!-- 3: תנועה לוד -->
+      <div class="proj-card fi d1">
+        <img class="proj-img" src="תכנון תנועה צירי העדפה בלוד.jpg" alt="צירי העדפה לתחבורה ציבורית – לוד">
+        <div class="proj-body">
+          <div class="proj-tag">תכנון תחבורה · לוד</div>
+          <h3>צירי העדפה לתחבורה ציבורית – לוד</h3>
+          <p>תכנון מפורט של צירי תנועה עם נתיבי העדפה לאוטובוסים ורכבי חירום, שיפור תנאי הולכי רגל ועיצוב מרחב הרחוב.</p>
+        </div>
+      </div>
+
+      <!-- 4: פינוי ובינוי ירושלים -->
+      <div class="proj-card fi d2">
+        <img class="proj-img" src="4550פינוי ובינוי דרך חברון ירושלים.jpg" alt="פינוי ובינוי דרך חברון – ירושלים">
+        <div class="proj-body">
+          <div class="proj-tag">קונסטרוקציה · ירושלים</div>
+          <h3>פינוי ובינוי – דרך חברון, ירושלים</h3>
+          <p>תכנון קונסטרוקציה למגדלי מגורים בפרויקט פינוי-בינוי בירושלים — כולל תיאום תשתיות, ניהול עומסים ופתרונות הנדסיים לסביבה עירונית מורכבת.</p>
+        </div>
+      </div>
+
+      <!-- 5: פארק איילון -->
+      <div class="proj-card fi d1">
+        <img class="proj-img" src="3304park-ayalon-or-yehuda-c21_0.jpg" alt="פארק איילון – אור יהודה">
+        <div class="proj-body">
+          <div class="proj-tag">מגורים ומסחר · אור יהודה</div>
+          <h3>פארק איילון – אור יהודה</h3>
+          <p>תכנון קונסטרוקציה לפרויקט מגורים ומסחר רחב-היקף — מבנים רב-קומתיים, קומות מסחריות וסביבה ציבורית משולבת.</p>
+        </div>
+      </div>
+
+      <!-- 6: בניין רם ירושלים -->
+      <div class="proj-card fi d2">
+        <img class="proj-img" src="4121בניין רם.jpg" alt="בניין רם – ירושלים">
+        <div class="proj-body">
+          <div class="proj-tag">קונסטרוקציה · ירושלים</div>
+          <h3>בניין רם – ירושלים</h3>
+          <p>תכנון קונסטרוקציה לבניין משרדים גבוה בלב ירושלים — פתרונות הנדסיים לאתר מורכב בסביבה הררית עם אתגרי יסוד ותיאום תשתיות.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="sec sec-cream">
+  <div class="container">
+    <div class="tag fi">הצוות המקצועי</div>
+    <div class="team-intro fi d1">
+      <div>
+        <div class="team-count"><span>200</span>+</div>
+        <h2 style="margin-top:.5rem;margin-bottom:1rem;">מהנדסים, הנדסאים<br>וטכנאים מומחים</h2>
+        <p class="team-desc">
+          צוות אמי-מתום כולל מהנדסי מבנים, מהנדסי תחבורה, מהנדסי תנועה,
+          מהנדסי מסילות, מתכנני תחבורה ורמזורים, מתאמי תשתיות, טכנאים ותמיכה מנהלית.
+          הניסיון המצטבר מאפשר לספק פתרונות יסודיים ומקיפים — מרעיון ועד ביצוע.
+        </p>
+      </div>
+      <div></div>
+    </div>
+
+    <div class="leadership-label fi d2">הנהלה בכירה</div>
+    <div class="leadership-grid fi d3">
+
+      <!-- Ron Tamir -->
+      <div class="leader-card">
+        <div class="leader-photo">
+          <img src="8538רון תמיר.jpg" alt="רון תמיר">
+        </div>
+        <div class="leader-body">
+          <div class="leader-role">יו"ר החברה</div>
+          <h3>רון תמיר</h3>
+          <div class="leader-cred">B.Sc, M.Sc · ראש תחום הסעת המונים ופרויקטים מיוחדים</div>
+        </div>
+      </div>
+
+      <!-- Yuval Tamir -->
+      <div class="leader-card">
+        <div class="leader-photo">
+          <img src="5515יובל תמיר סופי לאתר.jpg" alt="יובל תמיר">
+        </div>
+        <div class="leader-body">
+          <div class="leader-role">מנכ"ל החברה</div>
+          <h3>יובל תמיר</h3>
+          <div class="leader-cred">B.Sc, M.Sc, M.E. · ניהול אסטרטגי ופיתוח עסקי</div>
+        </div>
+      </div>
+
+      <!-- Daniel Papo -->
+      <div class="leader-card">
+        <div class="leader-photo">
+          <img src="1693פאפו.jpg" alt="דניאל פאפו">
+        </div>
+        <div class="leader-body">
+          <div class="leader-role">משנה למנכ"ל</div>
+          <h3>דניאל פאפו</h3>
+          <div class="leader-cred">M.R.E. · ניהול בכיר ופיתוח פרויקטים</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section id="clients" class="sec sec-white">
+  <div class="container">
+    <div class="clients-header fi">
+      <div class="tag">לקוחות נבחרים</div>
+      <h2>שותפים לבניית ישראל</h2>
+      <p class="lead">
+        אנו גאים לשמש כשותפים הנדסיים של הגופים הציבוריים והפרטיים המובילים —
+        מרשויות ממשלתיות ועיריות, דרך חברות תשתית לאומיות ועד יזמים פרטיים.
+      </p>
+    </div>
+    <div class="clients-grid fi d1">
+      <div class="client-cell">נתיבי איילון בע"מ</div>
+      <div class="client-cell">נתיבי ישראל בע"מ</div>
+      <div class="client-cell">כביש חוצה ישראל</div>
+      <div class="client-cell">רכבת ישראל</div>
+      <div class="client-cell">יפה נוף תשתיות</div>
+      <div class="client-cell">משרד הבינוי והשיכון</div>
+      <div class="client-cell">משרד התחבורה</div>
+      <div class="client-cell">עיריית תל אביב-יפו</div>
+      <div class="client-cell">עיריית חיפה</div>
+      <div class="client-cell">עיריית ירושלים</div>
+      <div class="client-cell">נת"ע — מטרופולין ת"א</div>
+      <div class="client-cell">רשות שדות התעופה</div>
+      <div class="client-cell">חברת נמלי ישראל</div>
+      <div class="client-cell">נמל חיפה</div>
+      <div class="client-cell">מנהל מקרקעי ישראל</div>
+      <div class="client-cell">מערכת הביטחון</div>
+      <div class="client-cell">חברת החשמל</div>
+      <div class="client-cell">משרד הבריאות</div>
+      <div class="client-cell">מוריה פיתוח ירושלים</div>
+      <div class="client-cell">משרד הפנים</div>
+      <div class="client-cell">בתי הזיקוק לנפט</div>
+      <div class="client-cell">הרשות לשירותים ציבוריים</div>
+      <div class="client-cell">צוות תכנית אב לתחבורה</div>
+      <div class="client-cell">יזמים פרטיים מובילים</div>
+      <div class="client-cell">עיריות ומועצות מקומיות</div>
+    </div>
+    <div class="intl-row fi d2">
+      <span class="intl-lbl">ניסיון בינלאומי</span>
+      <div class="intl-countries">
+        <span>אקוודור</span><span>גואטמלה</span><span>ניגריה</span>
+        <span>חוף השנהב</span><span>אנגולה</span><span>אוגנדה</span>
+        <span>קונגו</span><span>קמרון</span><span>קניה</span><span>גבון</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="tag fi">פרטי התקשרות</div>
+    <h2 class="fi d1">שלושה סניפים —<br>שירות אחד</h2>
+    <div class="contact-layout">
+      <div class="contact-copy fi d1">
+        <h3>נשמח לשמוע מכם</h3>
+        <p>
+          מחפשים שותף הנדסי אמין ומנוסה לפרויקט הבא?
+          נשמח להיפגש, להקשיב ולהציע פתרון מקצועי ומותאם לצרכיכם.
+        </p>
+        <a href="mailto:ha-office@amymetom.co.il" class="btn-org-dark">שלחו לנו מייל</a>
+      </div>
+      <div class="offices fi d2">
+        <div class="office">
+          <div class="office-tag">משרד ראשי</div>
+          <h4>חיפה</h4>
+          <div class="o-row">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            רח' יבנה 3, ת.ד. 4579, חיפה 3104402
+          </div>
+          <div class="o-row">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <a href="tel:048681111">04-8681111</a> &nbsp;|&nbsp; פקס: 04-8681112
+          </div>
+          <div class="o-row">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:ha-office@amymetom.co.il">ha-office@amymetom.co.il</a>
+          </div>
+        </div>
+        <div class="office">
+          <div class="office-tag">סניף מרכז</div>
+          <h4>קריית אונו</h4>
+          <div class="o-row">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            רח' נעמי שמר 5, בניין C, קומה 10, קריית אונו
+          </div>
+          <div class="o-row">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <a href="tel:036363500">03-6363500</a> &nbsp;|&nbsp; פקס: 03-6363501
+          </div>
+          <div class="o-row">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:ta-office@amymetom.co.il">ta-office@amymetom.co.il</a>
+          </div>
+        </div>
+        <div class="office">
+          <div class="office-tag">סניף ירושלים</div>
+          <h4>ירושלים</h4>
+          <div class="o-row">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            רח' יפו 97, בית כלל, קומה 2, משרד 201
+          </div>
+          <div class="o-row" style="margin-top:.6rem;font-size:.78rem;color:rgba(255,255,255,.3);">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            ניהול ובקרת בטיחות פרויקטים עבור אגף ההנדסה — הרכבת הקלה בירושלים
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo"><img src="לוגו אמי מתום -עברית שקוף.png" alt="אמי-מתום"></div>
+    <div class="footer-copy">© 2025 אמי-מתום מהנדסים ויועצים בע"מ · מ"ס חברה: 3357956 · כל הזכויות שמורות</div>
+    <div class="footer-links">
+      <a href="mailto:ha-office@amymetom.co.il">ha-office@amymetom.co.il</a>
+      <a href="tel:048681111">04-8681111</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ─── NAV SCROLL ─── */
+const nav = document.getElementById('nav');
+addEventListener('scroll', () => nav.classList.toggle('stuck', scrollY > 60), {passive:true});
+
+/* ─── FADE IN ─── */
+const io = new IntersectionObserver(entries =>
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('in') }),
+  {threshold:.1, rootMargin:'0px 0px -40px 0px'}
+);
+document.querySelectorAll('.fi').forEach(el => io.observe(el));
+
+/* ─── COUNTERS ─── */
+function count(el){
+  const t=+el.dataset.t, d=1600, s=performance.now();
+  (function f(n){
+    const p=Math.min((n-s)/d,1), e=1-Math.pow(1-p,3);
+    el.textContent=Math.round(e*t);
+    if(p<1) requestAnimationFrame(f);
+  })(s);
+}
+const cio = new IntersectionObserver(entries =>
+  entries.forEach(e => { if(e.isIntersecting && !e.target.dataset.done){e.target.dataset.done=1;count(e.target)} }),
+  {threshold:.5}
+);
+document.querySelectorAll('.cnt').forEach(el => cio.observe(el));
+
+/* ─── SMOOTH SCROLL ─── */
+document.querySelectorAll('a[href^="#"]').forEach(a =>
+  a.addEventListener('click', e => {
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}
+  })
+);
+</script>
+</body>
+</html>
